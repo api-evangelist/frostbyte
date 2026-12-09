@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Free API platform for developers and AI agents — 40+ services including IP Geolocation, Crypto Prices, Screenshots, DNS, Scraping, Code Execution. Free tier of 200 credits with no signup; USDC on Base top-ups via x402 for higher volume.
+Free API platform for developers and AI agents — 40+ services including IP Geolocation, Crypto Prices, Screenshots, DNS, Scraping, Code Execution, and Data Analytics. It offers a generous free tier of 200 credits without requiring signup, and supports USDC on Base for top‑ups to handle higher volume usage. The platform is designed for easy integration, providing clear documentation, SDKs, and a sandbox environment for testing. Frostbyte aims to empower developers to build innovative applications across finance, security, and web services, with a focus on reliability and low latency.
 
 **Areas:** Developer Tools · Utility APIs · Geolocation · Cryptocurrency · Screenshots · DNS · Web Scraping · AI Agents
 
@@ -95,13 +95,15 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Frostbyte Agentic Access](https://apis.io/agentic-access/frostbyte/frostbyte-agentic-access/)
 
-#### JSON Schema (3)
+#### JSON Schema (5)
 
 The data models the API reads and writes.
 
 - [FrostbyteCreditBalance](https://apis.io/schemas/frostbyte/frostbyte-credit-balance/)
 - [FrostbyteCryptoPrice](https://apis.io/schemas/frostbyte/frostbyte-crypto-price/)
+- [GeoResponse](https://apis.io/schemas/frostbyte/frostbyte-geo-response/)
 - [FrostbyteIPGeolocation](https://apis.io/schemas/frostbyte/frostbyte-ip-geolocation/)
+- [PricesResponse](https://apis.io/schemas/frostbyte/frostbyte-prices-response/)
 
 #### JSON Structure (1)
 
@@ -210,24 +212,24 @@ What the API costs to run, by operation.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://api-catalog-three.vercel.app/)
+- [Website](https://frostbyte-landing.vercel.app/)
 - [Documentation](https://api-catalog-three.vercel.app/)
 - [Getting started](https://api-catalog-three.vercel.app/guides/getting-started)
 
 ## API Evangelist rating
 
-**Kin Score 29.7** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 32.6** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 53.5 |
+| Discoverability | 80.4 |
+| Contract quality | 63.0 |
 | Contract governance | 13.6 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 38.1 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 26.2** — agent-aware
+**Agent readiness 25.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -250,8 +252,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 13.9** — Energy & Utilities
+**Regulatory alignment 9.0** — Energy & Utilities
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/frostbyte/](https://apis.io/providers/frostbyte/).
 
