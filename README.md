@@ -72,9 +72,8 @@ Free API platform for developers and AI agents — 40+ services including IP Geo
 
 Everything profiled for Frostbyte is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/frostbyte/](https://apis.io/providers/frostbyte/)** — or go straight to one of the APIs or properties below.
 
-### APIs (10)
+### APIs (15)
 
-- [Frostbyte Agent Infrastructure API](https://apis.io/apis/frostbyte/frostbyte-agent-infrastructure-api/) — 12 services
 - [Frostbyte Communication API](https://apis.io/apis/frostbyte/frostbyte-communication-api/) — 1 services
 - [Frostbyte Crypto Prices API](https://apis.io/apis/frostbyte/frostbyte-crypto-prices-api/) — Real-time cryptocurrency price endpoints
 - [Frostbyte Data & Analytics API](https://apis.io/apis/frostbyte/frostbyte-data-analytics-api/) — 7 services
@@ -84,6 +83,12 @@ Everything profiled for Frostbyte is published on APIs.io rather than in this re
 - [Frostbyte IP Geolocation API](https://apis.io/apis/frostbyte/frostbyte-ip-geolocation-api/) — IP address geolocation lookup endpoints
 - [Frostbyte Other API](https://apis.io/apis/frostbyte/frostbyte-other-api/) — The Other API from Frostbyte — 54 operation(s) for other.
 - [Frostbyte Security API](https://apis.io/apis/frostbyte/frostbyte-security-api/) — 1 services
+- [Frostbyte Agent Infrastructure API](https://apis.io/apis/frostbyte/frostbyte-agent-infrastructure-api/) — 12 services
+- [Frostbyte Analytics API](https://apis.io/apis/frostbyte/frostbyte-analytics-api/) — Usage statistics
+- [Frostbyte Auth API](https://apis.io/apis/frostbyte/frostbyte-auth-api/) — API key management
+- [Frostbyte Meta API](https://apis.io/apis/frostbyte/frostbyte-meta-api/) — Health and discovery
+- [Frostbyte Payments API](https://apis.io/apis/frostbyte/frostbyte-payments-api/) — USDC credit top-up
+- [Frostbyte Services API](https://apis.io/apis/frostbyte/frostbyte-services-api/) — Browse and discover agent services
 
 ### Published properties
 
@@ -95,15 +100,18 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Frostbyte Agentic Access](https://apis.io/agentic-access/frostbyte/frostbyte-agentic-access/)
 
-#### JSON Schema (5)
+#### JSON Schema (8)
 
 The data models the API reads and writes.
 
+- [ApiKey](https://apis.io/schemas/frostbyte/frostbyte-api-key/)
+- [Balance](https://apis.io/schemas/frostbyte/frostbyte-balance/)
 - [FrostbyteCreditBalance](https://apis.io/schemas/frostbyte/frostbyte-credit-balance/)
 - [FrostbyteCryptoPrice](https://apis.io/schemas/frostbyte/frostbyte-crypto-price/)
 - [GeoResponse](https://apis.io/schemas/frostbyte/frostbyte-geo-response/)
 - [FrostbyteIPGeolocation](https://apis.io/schemas/frostbyte/frostbyte-ip-geolocation/)
 - [PricesResponse](https://apis.io/schemas/frostbyte/frostbyte-prices-response/)
+- [Service](https://apis.io/schemas/frostbyte/frostbyte-service/)
 
 #### JSON Structure (1)
 
